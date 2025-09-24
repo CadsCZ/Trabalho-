@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Lista de Animes</title>
+  <link rel="stylesheet" href="visao.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/MyAnimeList_Logo.png" alt="Logo">
+      Animes Score
+    </div>
+    <div class="search">
+      <input type="text" placeholder="Buscar anime...">
+      <span class="icon">🔍</span>
+    </div>
+    <div class="actions">
+      <button class="btn">Login</button>
+      <button class="btn primary">Registrar</button>
+    </div>
+  </header>
+
+  <!-- Layout -->
+  <div class="container layout">
+    <!-- Conteúdo principal -->
+    <main class="main">
+      <div class="controls">
+        <div class="tabs">
+          <button class="active">Grid</button>
+          <button>Lista</button>
+        </div>
+      </div>
+
+      <!-- Grid de animes -->
+      <div class="grid">
+        <a href="#" class="anime-card">
+          <img src="https://cdn.myanimelist.net/images/anime/10/47347.jpg" alt="Attack on Titan">
+          <div class="meta">
+            <div class="title">Attack on Titan</div>
+            <div class="small">25 eps • 2013</div>
+            <div class="badge-row">
+              <div class="badge score">8.6</div>
+              <div class="badge">TV</div>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="anime-card">
+          <img src="https://cdn.myanimelist.net/images/anime/5/17407.jpg" alt="Death Note">
+          <div class="meta">
+            <div class="title">Naruto Shippuden</div>
+            <div class="small">37 eps • 2006</div>
+            <div class="badge-row">
+              <div class="badge score">8.7</div>
+              <div class="badge">TV</div>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="anime-card">
+          <img src="https://cdn.myanimelist.net/images/anime/3/40451.jpg" alt="Fullmetal Alchemist: Brotherhood">
+          <div class="meta">
+            <div class="title">FMAB</div>
+            <div class="small">64 eps • 2009</div>
+            <div class="badge-row">
+              <div class="badge score">9.1</div>
+              <div class="badge">TV</div>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Lista -->
+      <div class="list">
+        <div class="list-item">
+          <img src="https://cdn.myanimelist.net/images/anime/11/39717.jpg" alt="Naruto">
+          <div>
+            <div class="title">Naruto</div>
+            <div class="meta">220 eps • 2002</div>
+          </div>
+          <div class="badge-row">
+            <div class="badge score">7.9</div>
+            <div class="badge">TV</div>
+          </div>
+        </div>
+        <div class="list-item">
+          <img src="https://cdn.myanimelist.net/images/anime/1223/96541.jpg" alt="Demon Slayer">
+          <div>
+            <div class="title">Demon Slayer</div>
+            <div class="meta">26 eps • 2019</div>
+          </div>
+          <div class="badge-row">
+            <div class="badge score">8.6</div>
+            <div class="badge">TV</div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="card widget">
+        <h4>Animes Populares</h4>
+        <div class="list">
+          <div class="list-item">
+            <img src="https://cdn.myanimelist.net/images/anime/7/73916.jpg" alt="One Punch Man">
+            <div>
+              <div class="title">One Punch Man</div>
+              <div class="meta">12 eps • 2015</div>
+            </div>
+          </div>
+          <div class="list-item">
+            <img src="https://cdn.myanimelist.net/images/anime/6/73245.jpg" alt="My Hero Academia">
+            <div>
+              <div class="title">Boku no Hero</div>
+              <div class="meta">13 eps • 2016</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+<script src="fuincionamento.js"></script>
+</body>
+</html>
